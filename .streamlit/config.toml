@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00FF41"          # Matrix/Mech Green
+backgroundColor = "#0E1117"       # Deep Space Black
+secondaryBackgroundColor = "#161B22" # Dark Steel Gray
+textColor = "#FFFFFF"             # Crisp White
+font = "monospace"                # Makes it look like code/data
